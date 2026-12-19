@@ -1,0 +1,1 @@
+{ "checks": [ { "name": "Repository rules present", "workingDirectory": ".", "when": ["**"], "run": "test -f AGENTS.md" } ] }
